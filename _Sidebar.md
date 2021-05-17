@@ -1,1 +1,0 @@
-[notes](https://github.com/nfgrep/notes)
